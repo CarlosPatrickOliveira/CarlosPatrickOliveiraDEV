@@ -1,0 +1,6 @@
+@SistemaFinaceiro_HostAddress = http://localhost:5003
+
+GET {{SistemaFinaceiro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
